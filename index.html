@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário - GIT</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>
+            Quiz sobre GIT
+        </h1>
+    </header>
+    <main>
+        <script>
+            let acertos = 0;
+            let erros = 0;
+
+            let pergunta1 = Number(prompt("1- Quem é o criador do GIT? \n 1- Bill Gates \n 2- Steve Jobs \n 3- Linus Torvald \n 4- Kojima"));
+            if (pergunta1 == 3) {
+                acertos++
+            } else{
+                document.write("Você errou a pergunta 1, quem criou o GIT foi Linus Torvald<br>");
+                erros++
+            }
+            
+            let pergunta2 = Number(prompt("2- Para que o GIT foi criado? \n 1-Facilitar o gerenciamento do Kernel do Linux \n 2-Para ser uma linguagem de programação \n 3-Para gerenciar o Windows \n 4- Para fazer banco de dados"));
+            if (pergunta2 == 1) {
+                acertos++
+            } else{
+                document.write("Você errou a pergunta 2, o GIT foi criado para facilitar o gerenciamento do Kernel do Linux'<br>")
+                erros++
+            }
+
+            let pergunta3 = Number(prompt("3- Qual das opções abaixo é um exemplo de interface gráfica feitas para facilitar o uso do GIT? \n 1-Docker \n 2-GitLab \n 3-Amazon Web Services \n 4-HibGut"));
+            if (pergunta3 == 2){
+                acertos++
+            } else{
+                document.write("Você errou a pergunta 3, o GitLab é um exemplo de interface gráfico<br>");
+                erros++
+            }
+
+            let pergunta4 = confirm("4- O comando git commit serve para salvar alterações?");
+            if (pergunta4 == true){
+                acertos++
+            } else {
+                document.write("Você errou a pergunta 4, o git commit serve para salvar as alterações<br>");
+                erros++
+            }
+
+            let pergunta5 = Number(prompt("5- Em que ano o GIT foi criado? \n 1-2000 \n 2-2001 \n 3-2002 \n 4-2005"));
+            if (pergunta5 == 4) {
+                acertos++
+            } else {
+                document.write("Você errou a pergunta 5, o GIT foi criado em 2005<br>");
+                erros++
+            }
+
+            let pergunta6 = confirm("6- O comando git push busca e mescla as alterações no repositório remoto com as do repositório local");
+            if (pergunta6 == true){
+                acertos++
+            } else{
+                document.write("Você errou a pergunta 6, o git push busca e mescla as alterações no repositório remoto com as do repositório local<br>");
+                erros++
+            }
+
+            let pergunta7 = Number(prompt("7- Qual é o comando utilizado para criar um novo repositório? \n 1- pull \n 2-push \n 3- commit \n 4- init"));
+            if (pergunta7 == 4) {
+                acertos++
+            } else{
+                document.write("Você errou a pergunta 7, o comando utilizado para criar um novo repositório é o git init<br>");
+                erros++
+            }
+
+            let pergunta8 = Number(prompt("8- Qual do sistemas abaixo não é de versionamento? \n 1- Mercurial \n 2- CVS \n 3- SVN \n 4- Sublime"));
+            if(pergunta8 == 4){
+                acertos++
+            } else{
+                document.write("Você errou a pergunta 8, o Sublime não é um sistema de versionamento<br>");
+                erros++
+            }
+
+            let pergunta9 = confirm("9- O GIT e o GitHub são a mesma coisa?");
+            if (pergunta9 == false) {
+                acertos++
+            } else{
+                document.write("Você errou a pergunta 9, o GIT e o GiTHub são diferentes<br>");
+                erros++
+            }
+
+            let pergunta10 = Number(prompt("10- Qual comando utilizamos para copiar um repositório Git de um local para outro? \n 1- clone \n 2- status \n 3-fetch \n 4- remote add"));
+            if (pergunta10 == 1){
+                acertos++
+            }else{
+                document.write("Você errou a pergunta 10, o comando utilizado para copiar um repositório de um local para outro é o git clone<br>")
+                erros++
+            }
+
+            document.write("<h2>De 10 perguntas você acertou "+acertos+" e errou "+erros+"</h2>");
+
+       
+       </script>
+    </main>
+</body>
+</html>
